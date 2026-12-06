@@ -20,7 +20,7 @@
     ],
     "homepage": "",
     "description": "Open Python 3 API for making your own Smash Bros: Melee AI that works with Slippi Online",
-    "fetchedAt": "2026-12-05T13:26:31.386Z"
+    "fetchedAt": "2026-12-06T13:36:41.144Z"
   },
   "amidos2006/mario-ai-framework": {
     "fullName": "amidos2006/Mario-AI-Framework",
@@ -37,7 +37,7 @@
     "topics": [],
     "homepage": "https://amidos2006.github.io/Mario-AI-Framework/",
     "description": "10th Anniversary Edition (Not endorsed by Nintendo)",
-    "fetchedAt": "2026-12-05T13:26:31.378Z"
+    "fetchedAt": "2026-12-06T13:36:41.145Z"
   },
   "arnaudstiegler/gamengen-repro": {
     "fullName": "arnaudstiegler/gameNgen-repro",
@@ -54,7 +54,7 @@
     "topics": [],
     "homepage": "",
     "description": "An open source implementation of the gameNgen paper",
-    "fetchedAt": "2026-12-05T13:26:31.450Z"
+    "fetchedAt": "2026-12-06T13:36:41.191Z"
   },
   "art-from-the-machine/mantella": {
     "fullName": "art-from-the-machine/Mantella",
@@ -79,7 +79,7 @@
     ],
     "homepage": "https://art-from-the-machine.github.io/Mantella/",
     "description": "Mantella is a Skyrim and Fallout 4 mod which allows you to naturally speak to NPCs using a Speech-to-Text → LLMs → Text-to-Speech pipeline",
-    "fetchedAt": "2026-12-05T13:26:31.368Z"
+    "fetchedAt": "2026-12-06T13:36:41.070Z"
   },
   "bwapi/bwapi": {
     "fullName": "bwapi/bwapi",
@@ -104,11 +104,11 @@
     ],
     "homepage": "http://bwapi.github.io/",
     "description": "Brood War API",
-    "fetchedAt": "2026-12-05T13:26:31.414Z"
+    "fetchedAt": "2026-12-06T13:36:41.226Z"
   },
   "cabaletta/baritone": {
     "fullName": "cabaletta/baritone",
-    "stars": 9399,
+    "stars": 9401,
     "forks": 2086,
     "openIssues": 922,
     "archived": false,
@@ -131,7 +131,7 @@
     ],
     "homepage": "",
     "description": "google maps for block game",
-    "fetchedAt": "2026-12-05T13:26:31.816Z"
+    "fetchedAt": "2026-12-06T13:36:41.533Z"
   },
   "chuckhearthstone/silverfish": {
     "fullName": "ChuckHearthstone/SilverFish",
@@ -148,7 +148,7 @@
     "topics": [],
     "homepage": "",
     "description": "Hearthstone AI derived from https://github.com/noHero123/silverfish",
-    "fetchedAt": "2026-12-05T13:26:31.857Z"
+    "fetchedAt": "2026-12-06T13:36:41.555Z"
   },
   "chynl/snake": {
     "fullName": "chynl/snake",
@@ -176,11 +176,11 @@
     ],
     "homepage": "",
     "description": "Playing the game of snake with AI.",
-    "fetchedAt": "2026-12-05T13:26:31.826Z"
+    "fetchedAt": "2026-12-06T13:36:41.630Z"
   },
   "csslab/maia-chess": {
     "fullName": "CSSLab/maia-chess",
-    "stars": 1282,
+    "stars": 1283,
     "forks": 153,
     "openIssues": 17,
     "archived": false,
@@ -199,7 +199,7 @@
     ],
     "homepage": "https://maiachess.com",
     "description": "Maia is a human-like neural network chess engine trained on millions of human games.",
-    "fetchedAt": "2026-12-05T13:26:31.915Z"
+    "fetchedAt": "2026-12-06T13:36:41.630Z"
   },
   "datamllab/rlcard": {
     "fullName": "datamllab/rlcard",
@@ -235,7 +235,7 @@
     ],
     "homepage": "http://www.rlcard.org",
     "description": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.",
-    "fetchedAt": "2026-12-05T13:26:31.895Z"
+    "fetchedAt": "2026-12-06T13:36:41.647Z"
   },
   "diambra/arena": {
     "fullName": "diambra/arena",
@@ -262,11 +262,11 @@
     ],
     "homepage": "https://docs.diambra.ai",
     "description": "DIAMBRA Arena: a New Reinforcement Learning Platform for Research and Experimentation",
-    "fetchedAt": "2026-12-05T13:26:32.371Z"
+    "fetchedAt": "2026-12-06T13:36:42.048Z"
   },
   "equim-chan/mortal": {
     "fullName": "Equim-chan/Mortal",
-    "stars": 1631,
+    "stars": 1634,
     "forks": 236,
     "openIssues": 13,
     "archived": false,
@@ -288,7 +288,7 @@
     ],
     "homepage": "https://mortal.ekyu.moe",
     "description": "🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.",
-    "fetchedAt": "2026-12-05T13:26:32.324Z"
+    "fetchedAt": "2026-12-06T13:36:42.063Z"
   },
   "erickfm/mimic": {
     "fullName": "erickfm/MIMIC",
@@ -305,7 +305,7 @@
     "topics": [],
     "homepage": null,
     "description": "Melee Imitation Model for Input Cloning",
-    "fetchedAt": "2026-12-05T13:26:32.415Z"
+    "fetchedAt": "2026-12-06T13:36:42.183Z"
   },
   "ericsteinberger/pokerrl": {
     "fullName": "EricSteinberger/PokerRL",
@@ -331,7 +331,7 @@
     ],
     "homepage": null,
     "description": "Framework for Multi-Agent Deep Reinforcement Learning in Poker",
-    "fetchedAt": "2026-12-05T13:26:32.368Z"
+    "fetchedAt": "2026-12-06T13:36:42.123Z"
   },
   "facebookresearch/minihack": {
     "fullName": "facebookresearch/minihack",
@@ -348,12 +348,12 @@
     "topics": [],
     "homepage": "",
     "description": "MiniHack the Planet: A Sandbox for Open-Ended Reinforcement Learning Research",
-    "fetchedAt": "2026-12-05T13:26:32.801Z"
+    "fetchedAt": "2026-12-06T13:36:42.389Z"
   },
   "farama-foundation/arcade-learning-environment": {
     "fullName": "Farama-Foundation/Arcade-Learning-Environment",
     "stars": 2462,
-    "forks": 487,
+    "forks": 486,
     "openIssues": 48,
     "archived": false,
     "license": "GPL-2.0",
@@ -365,12 +365,12 @@
     "topics": [],
     "homepage": "https://ale.farama.org/",
     "description": "A simple framework that allows researchers and hobbyists to develop AI agents for Atari 2600 games",
-    "fetchedAt": "2026-12-05T13:26:32.778Z"
+    "fetchedAt": "2026-12-06T13:36:42.544Z"
   },
   "farama-foundation/gymnasium": {
     "fullName": "Farama-Foundation/Gymnasium",
     "stars": 12882,
-    "forks": 1563,
+    "forks": 1561,
     "openIssues": 125,
     "archived": false,
     "license": "MIT",
@@ -386,12 +386,12 @@
     ],
     "homepage": "https://gymnasium.farama.org",
     "description": "A standard API for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym)",
-    "fetchedAt": "2026-12-05T13:26:32.884Z"
+    "fetchedAt": "2026-12-06T13:36:42.472Z"
   },
   "farama-foundation/vizdoom": {
     "fullName": "Farama-Foundation/ViZDoom",
-    "stars": 2113,
-    "forks": 461,
+    "stars": 2114,
+    "forks": 462,
     "openIssues": 40,
     "archived": false,
     "license": null,
@@ -412,18 +412,18 @@
     ],
     "homepage": "https://vizdoom.farama.org/",
     "description": "Reinforcement Learning environments based on the 1993 game Doom :godmode:",
-    "fetchedAt": "2026-12-05T13:26:32.806Z"
+    "fetchedAt": "2026-12-06T13:36:42.579Z"
   },
   "fatelessai/skyrimnet-gameplugin": {
     "fullName": "FatelessAI/SkyrimNet-GamePlugin",
     "stars": 396,
-    "forks": 54,
-    "openIssues": 208,
+    "forks": 55,
+    "openIssues": 212,
     "archived": false,
     "license": "NOASSERTION",
     "language": "Papyrus",
-    "lastCommitAt": "2026-12-03T15:55:30Z",
-    "pushedAt": "2026-12-05T06:47:58Z",
+    "lastCommitAt": "2026-12-06T07:05:17Z",
+    "pushedAt": "2026-12-06T07:05:18Z",
     "createdAt": "2025-05-05T21:32:27Z",
     "defaultBranch": "main",
     "topics": [
@@ -436,18 +436,18 @@
     ],
     "homepage": "https://fateless.ai",
     "description": "AI NPCs for Skyrim that talk, remember, react and act, voiced in real time. By Fateless.",
-    "fetchedAt": "2026-12-05T13:26:32.832Z"
+    "fetchedAt": "2026-12-06T13:36:42.652Z"
   },
   "google-deepmind/open_spiel": {
     "fullName": "google-deepmind/open_spiel",
-    "stars": 5641,
-    "forks": 1226,
-    "openIssues": 112,
+    "stars": 5642,
+    "forks": 1227,
+    "openIssues": 113,
     "archived": false,
     "license": "Apache-2.0",
     "language": "Python",
     "lastCommitAt": "2026-11-13T14:45:16Z",
-    "pushedAt": "2026-11-14T03:57:21Z",
+    "pushedAt": "2026-12-05T18:42:29Z",
     "createdAt": "2019-07-22T13:50:21Z",
     "defaultBranch": "master",
     "topics": [
@@ -459,12 +459,12 @@
     ],
     "homepage": "",
     "description": "OpenSpiel is a collection of environments and algorithms for research in general reinforcement learning and search/planning in games.",
-    "fetchedAt": "2026-12-05T13:26:33.235Z"
+    "fetchedAt": "2026-12-06T13:36:42.830Z"
   },
   "google-deepmind/pysc2": {
     "fullName": "google-deepmind/pysc2",
     "stars": 8342,
-    "forks": 1164,
+    "forks": 1165,
     "openIssues": 65,
     "archived": false,
     "license": "Apache-2.0",
@@ -483,11 +483,11 @@
     ],
     "homepage": "",
     "description": "StarCraft II Learning Environment",
-    "fetchedAt": "2026-12-05T13:26:32.226Z"
+    "fetchedAt": "2026-12-06T13:36:41.977Z"
   },
   "google/dopamine": {
     "fullName": "google/dopamine",
-    "stars": 10936,
+    "stars": 10938,
     "forks": 1388,
     "openIssues": 113,
     "archived": false,
@@ -506,7 +506,7 @@
     ],
     "homepage": "https://github.com/google/dopamine",
     "description": "Dopamine is a research framework for fast prototyping of reinforcement learning algorithms. ",
-    "fetchedAt": "2026-12-05T13:26:33.232Z"
+    "fetchedAt": "2026-12-06T13:36:42.906Z"
   },
   "hsahovic/poke-env": {
     "fullName": "hsahovic/poke-env",
@@ -536,12 +536,12 @@
     ],
     "homepage": "https://poke-env.readthedocs.io/",
     "description": "Poke-env: Python Interface for Pokemon Showdown Bots",
-    "fetchedAt": "2026-12-05T13:26:33.206Z"
+    "fetchedAt": "2026-12-06T13:36:42.947Z"
   },
   "jackhopkins/factorio-learning-environment": {
     "fullName": "JackHopkins/factorio-learning-environment",
     "stars": 1227,
-    "forks": 109,
+    "forks": 110,
     "openIssues": 99,
     "archived": false,
     "license": "NOASSERTION",
@@ -553,7 +553,7 @@
     "topics": [],
     "homepage": "https://jackhopkins.github.io/factorio-learning-environment/versions/0.3.0.html",
     "description": "A non-saturating, open-ended environment for evaluating LLMs in Factorio",
-    "fetchedAt": "2026-12-05T13:26:33.254Z"
+    "fetchedAt": "2026-12-06T13:36:42.976Z"
   },
   "jjyg/df-ai": {
     "fullName": "jjyg/df-ai",
@@ -570,11 +570,11 @@
     "topics": [],
     "homepage": null,
     "description": "dwarf fortress AI script",
-    "fetchedAt": "2026-12-05T13:26:33.312Z"
+    "fetchedAt": "2026-12-06T13:36:43.135Z"
   },
   "junxiaosong/alphazero_gomoku": {
     "fullName": "junxiaosong/AlphaZero_Gomoku",
-    "stars": 3637,
+    "stars": 3638,
     "forks": 1017,
     "openIssues": 81,
     "archived": false,
@@ -601,7 +601,7 @@
     ],
     "homepage": "",
     "description": "An implementation of the AlphaZero algorithm for Gomoku (also called Gobang or Five in a Row) ",
-    "fetchedAt": "2026-12-05T13:26:33.674Z"
+    "fetchedAt": "2026-12-06T13:36:43.262Z"
   },
   "kautenja/gym-super-mario-bros": {
     "fullName": "Kautenja/gym-super-mario-bros",
@@ -628,11 +628,11 @@
     ],
     "homepage": "",
     "description": "Gymnasium environments for NES Mario games, with task metadata, reward instrumentation, and reproducible evaluation interfaces.",
-    "fetchedAt": "2026-12-05T13:26:33.647Z"
+    "fetchedAt": "2026-12-06T13:36:43.320Z"
   },
   "kwai/douzero": {
     "fullName": "kwai/DouZero",
-    "stars": 4706,
+    "stars": 4705,
     "forks": 650,
     "openIssues": 35,
     "archived": false,
@@ -650,7 +650,7 @@
     ],
     "homepage": "https://douzero.org/",
     "description": "[ICML 2021] DouZero: Mastering DouDizhu with Self-Play Deep Reinforcement Learning | 斗地主AI",
-    "fetchedAt": "2026-12-05T13:26:33.635Z"
+    "fetchedAt": "2026-12-06T13:36:43.401Z"
   },
   "leela-zero/leela-zero": {
     "fullName": "leela-zero/leela-zero",
@@ -667,13 +667,13 @@
     "topics": [],
     "homepage": null,
     "description": "Go engine with no human-provided knowledge, modeled after the AlphaGo Zero paper.",
-    "fetchedAt": "2026-12-05T13:26:33.729Z"
+    "fetchedAt": "2026-12-06T13:36:43.517Z"
   },
   "leelachesszero/lc0": {
     "fullName": "LeelaChessZero/lc0",
-    "stars": 3308,
-    "forks": 634,
-    "openIssues": 291,
+    "stars": 3309,
+    "forks": 635,
+    "openIssues": 290,
     "archived": false,
     "license": "GPL-3.0",
     "language": "C++",
@@ -697,35 +697,35 @@
     ],
     "homepage": "https://lczero.org/",
     "description": "Open source neural network chess engine with GPU acceleration and broad hardware support.",
-    "fetchedAt": "2026-12-05T13:26:33.759Z"
+    "fetchedAt": "2026-12-06T13:36:43.565Z"
   },
   "lightvector/katago": {
     "fullName": "lightvector/KataGo",
-    "stars": 5331,
+    "stars": 5333,
     "forks": 791,
-    "openIssues": 510,
+    "openIssues": 509,
     "archived": false,
     "license": "NOASSERTION",
     "language": "C++",
-    "lastCommitAt": "2026-12-04T06:09:09Z",
-    "pushedAt": "2026-12-04T06:09:14Z",
+    "lastCommitAt": "2026-12-05T18:28:08Z",
+    "pushedAt": "2026-12-05T18:28:32Z",
     "createdAt": "2019-02-26T04:57:14Z",
     "defaultBranch": "master",
     "topics": [],
     "homepage": "https://katagotraining.org/",
     "description": "GTP engine and self-play learning in Go",
-    "fetchedAt": "2026-12-05T13:26:34.064Z"
+    "fetchedAt": "2026-12-06T13:36:43.666Z"
   },
   "magefree/mage": {
     "fullName": "magefree/mage",
     "stars": 2425,
     "forks": 1010,
-    "openIssues": 1826,
+    "openIssues": 1825,
     "archived": false,
     "license": "MIT",
     "language": "Java",
-    "lastCommitAt": "2026-12-05T10:27:34Z",
-    "pushedAt": "2026-12-05T10:27:49Z",
+    "lastCommitAt": "2026-12-06T12:05:38Z",
+    "pushedAt": "2026-12-06T12:08:37Z",
     "createdAt": "2012-04-27T13:18:34Z",
     "defaultBranch": "master",
     "topics": [
@@ -751,7 +751,7 @@
     ],
     "homepage": "https://xmage.today",
     "description": "XMage - Magic Another Game Engine",
-    "fetchedAt": "2026-12-05T13:26:34.083Z"
+    "fetchedAt": "2026-12-06T13:36:43.784Z"
   },
   "microsoft/jericho": {
     "fullName": "microsoft/jericho",
@@ -772,7 +772,7 @@
     ],
     "homepage": "",
     "description": "A learning environment for man-made Interactive Fiction games.",
-    "fetchedAt": "2026-12-05T13:26:34.114Z"
+    "fetchedAt": "2026-12-06T13:36:44.023Z"
   },
   "microsoft/malmo": {
     "fullName": "microsoft/malmo",
@@ -789,7 +789,7 @@
     "topics": [],
     "homepage": "https://www.microsoft.com/en-us/research/project/project-malmo/",
     "description": "Project Malmo is a platform for Artificial Intelligence experimentation and research built on top of Minecraft. We aim to inspire a new generation of research into challenging new problems presented by this unique environment. --- For installation instructions, scroll down to *Getting Started* below, or visit the project page for more information:",
-    "fetchedAt": "2026-12-05T13:26:34.223Z"
+    "fetchedAt": "2026-12-06T13:36:43.931Z"
   },
   "minedojo/mineclip": {
     "fullName": "MineDojo/MineCLIP",
@@ -806,7 +806,7 @@
     "topics": [],
     "homepage": "",
     "description": "Foundation Model for MineDojo",
-    "fetchedAt": "2026-12-05T13:26:34.229Z"
+    "fetchedAt": "2026-12-06T13:36:44.065Z"
   },
   "minedojo/minedojo": {
     "fullName": "MineDojo/MineDojo",
@@ -823,11 +823,11 @@
     "topics": [],
     "homepage": null,
     "description": "Building Open-Ended Embodied Agents with Internet-Scale Knowledge",
-    "fetchedAt": "2026-12-05T13:26:34.539Z"
+    "fetchedAt": "2026-12-06T13:36:44.151Z"
   },
   "minedojo/voyager": {
     "fullName": "MineDojo/Voyager",
-    "stars": 7358,
+    "stars": 7359,
     "forks": 709,
     "openIssues": 7,
     "archived": false,
@@ -845,7 +845,7 @@
     ],
     "homepage": "https://voyager.minedojo.org/",
     "description": "An Open-Ended Embodied Agent with Large Language Models",
-    "fetchedAt": "2026-12-05T13:26:34.488Z"
+    "fetchedAt": "2026-12-06T13:36:44.267Z"
   },
   "minerllabs/minerl": {
     "fullName": "minerllabs/minerl",
@@ -862,12 +862,12 @@
     "topics": [],
     "homepage": "http://minerl.io/docs/",
     "description": "MineRL Competition for Sample Efficient Reinforcement Learning - Python Package",
-    "fetchedAt": "2026-12-05T13:26:34.509Z"
+    "fetchedAt": "2026-12-06T13:36:44.397Z"
   },
   "mshumer/claude-of-duty": {
     "fullName": "mshumer/Claude-of-Duty",
-    "stars": 3540,
-    "forks": 547,
+    "stars": 3542,
+    "forks": 548,
     "openIssues": 25,
     "archived": false,
     "license": "MIT",
@@ -879,7 +879,7 @@
     "topics": [],
     "homepage": null,
     "description": "A Call of Duty-quality FPS in Three.js, built from a single prompt.",
-    "fetchedAt": "2026-12-05T13:26:34.663Z"
+    "fetchedAt": "2026-12-06T13:36:44.435Z"
   },
   "nethack-le/nle": {
     "fullName": "NetHack-LE/nle",
@@ -896,7 +896,7 @@
     "topics": [],
     "homepage": null,
     "description": "The NetHack Learning Environment",
-    "fetchedAt": "2026-12-05T13:26:34.812Z"
+    "fetchedAt": "2026-12-06T13:36:44.722Z"
   },
   "nneonneo/2048-ai": {
     "fullName": "nneonneo/2048-ai",
@@ -913,7 +913,7 @@
     "topics": [],
     "homepage": null,
     "description": "AI for the 2048 game",
-    "fetchedAt": "2026-12-05T13:26:34.912Z"
+    "fetchedAt": "2026-12-06T13:36:44.601Z"
   },
   "nuno-faria/tetris-ai": {
     "fullName": "nuno-faria/tetris-ai",
@@ -935,13 +935,13 @@
     ],
     "homepage": null,
     "description": "A deep reinforcement learning bot that plays tetris",
-    "fetchedAt": "2026-12-05T13:26:34.847Z"
+    "fetchedAt": "2026-12-06T13:36:44.745Z"
   },
   "official-stockfish/stockfish": {
     "fullName": "official-stockfish/Stockfish",
-    "stars": 17622,
-    "forks": 3219,
-    "openIssues": 50,
+    "stars": 17631,
+    "forks": 3222,
+    "openIssues": 51,
     "archived": false,
     "license": "GPL-3.0",
     "language": "C++",
@@ -958,7 +958,7 @@
     ],
     "homepage": "https://stockfishchess.org/",
     "description": "A free and strong UCI chess engine",
-    "fetchedAt": "2026-12-05T13:26:35.031Z"
+    "fetchedAt": "2026-12-06T13:36:44.817Z"
   },
   "oidahdsah0/rimworld_ai_framework": {
     "fullName": "oidahdsah0/Rimworld_AI_Framework",
@@ -987,7 +987,7 @@
     ],
     "homepage": "https://github.com/oidahdsah0/Rimworld_AI_Framework",
     "description": " A revolutionary AI-powered framework for RimWorld that brings Large Language Models directly into colony management. Features intelligent administrative terminals, context-aware decision making, and seamless AI integration for enhanced gameplay experiences.",
-    "fetchedAt": "2026-12-05T13:26:35.081Z"
+    "fetchedAt": "2026-12-06T13:36:44.940Z"
   },
   "openai/baselines": {
     "fullName": "openai/baselines",
@@ -1004,12 +1004,12 @@
     "topics": [],
     "homepage": "",
     "description": "OpenAI Baselines: high-quality implementations of reinforcement learning algorithms",
-    "fetchedAt": "2026-12-05T13:26:35.247Z"
+    "fetchedAt": "2026-12-06T13:36:44.991Z"
   },
   "openai/gym": {
     "fullName": "openai/gym",
     "stars": 37232,
-    "forks": 8658,
+    "forks": 8657,
     "openIssues": 128,
     "archived": true,
     "license": "NOASSERTION",
@@ -1021,7 +1021,7 @@
     "topics": [],
     "homepage": "https://www.gymlibrary.dev",
     "description": "A toolkit for developing and comparing reinforcement learning algorithms.",
-    "fetchedAt": "2026-12-05T13:26:35.240Z"
+    "fetchedAt": "2026-12-06T13:36:45.145Z"
   },
   "openai/random-network-distillation": {
     "fullName": "openai/random-network-distillation",
@@ -1040,7 +1040,7 @@
     ],
     "homepage": "https://openai.com/blog/reinforcement-learning-with-prediction-based-rewards/",
     "description": "Code for the paper \"Exploration by Random Network Distillation\"",
-    "fetchedAt": "2026-12-05T13:26:35.327Z"
+    "fetchedAt": "2026-12-06T13:36:45.158Z"
   },
   "openai/retro": {
     "fullName": "openai/retro",
@@ -1057,7 +1057,7 @@
     "topics": [],
     "homepage": null,
     "description": "Retro Games in Gym",
-    "fetchedAt": "2026-12-05T13:26:35.603Z"
+    "fetchedAt": "2026-12-06T13:36:45.265Z"
   },
   "opendilab/di-star": {
     "fullName": "opendilab/DI-star",
@@ -1082,7 +1082,7 @@
     ],
     "homepage": "",
     "description": "An artificial intelligence platform for the StarCraft II with large-scale distributed training and grand-master agents.",
-    "fetchedAt": "2026-12-05T13:26:35.547Z"
+    "fetchedAt": "2026-12-06T13:36:45.434Z"
   },
   "ov3y/2048-ai": {
     "fullName": "ov3y/2048-AI",
@@ -1099,7 +1099,7 @@
     "topics": [],
     "homepage": null,
     "description": null,
-    "fetchedAt": "2026-12-05T13:26:35.710Z"
+    "fetchedAt": "2026-12-06T13:36:45.430Z"
   },
   "oxwhirl/smac": {
     "fullName": "oxwhirl/smac",
@@ -1122,7 +1122,7 @@
     ],
     "homepage": "",
     "description": "SMAC: The StarCraft Multi-Agent Challenge",
-    "fetchedAt": "2026-12-05T13:26:35.772Z"
+    "fetchedAt": "2026-12-06T13:36:45.621Z"
   },
   "peter1591/hearthstone-ai": {
     "fullName": "peter1591/hearthstone-ai",
@@ -1145,7 +1145,7 @@
     ],
     "homepage": "",
     "description": "A Hearthstone AI based on Monte Carlo tree search and neural nets written in modern C++.",
-    "fetchedAt": "2026-12-05T13:26:35.813Z"
+    "fetchedAt": "2026-12-06T13:36:45.598Z"
   },
   "pmariglia/foul-play": {
     "fullName": "pmariglia/foul-play",
@@ -1172,7 +1172,7 @@
     ],
     "homepage": "",
     "description": "A Pokemon Showdown Battle AI",
-    "fetchedAt": "2026-12-05T13:26:35.935Z"
+    "fetchedAt": "2026-12-06T13:36:45.662Z"
   },
   "ppaquette/gym-doom": {
     "fullName": "ppaquette/gym-doom",
@@ -1189,13 +1189,13 @@
     "topics": [],
     "homepage": null,
     "description": "Gym - Doom environments based on VizDoom.",
-    "fetchedAt": "2026-12-05T13:26:36.086Z"
+    "fetchedAt": "2026-12-06T13:36:45.893Z"
   },
   "prismarinejs/mineflayer": {
     "fullName": "PrismarineJS/mineflayer",
-    "stars": 7841,
+    "stars": 7843,
     "forks": 1573,
-    "openIssues": 617,
+    "openIssues": 618,
     "archived": false,
     "license": "MIT",
     "language": "JavaScript",
@@ -1213,12 +1213,12 @@
     ],
     "homepage": "https://prismarinejs.github.io/mineflayer/",
     "description": "Create Minecraft bots with a powerful, stable, and high level JavaScript API.",
-    "fetchedAt": "2026-12-05T13:26:36.096Z"
+    "fetchedAt": "2026-12-06T13:36:45.866Z"
   },
   "pwhiddy/pokemonredexperiments": {
     "fullName": "PWhiddy/PokemonRedExperiments",
     "stars": 7949,
-    "forks": 786,
+    "forks": 785,
     "openIssues": 85,
     "archived": false,
     "license": "MIT",
@@ -1230,11 +1230,11 @@
     "topics": [],
     "homepage": "",
     "description": "Playing Pokemon Red with Reinforcement Learning",
-    "fetchedAt": "2026-12-05T13:26:36.159Z"
+    "fetchedAt": "2026-12-06T13:36:45.999Z"
   },
   "rlbot/rlbot": {
     "fullName": "RLBot/RLBot",
-    "stars": 625,
+    "stars": 626,
     "forks": 120,
     "openIssues": 39,
     "archived": false,
@@ -1250,7 +1250,7 @@
     ],
     "homepage": "",
     "description": "A framework that allows people to write their own Rocket League bots.",
-    "fetchedAt": "2026-12-05T13:26:36.239Z"
+    "fetchedAt": "2026-12-06T13:36:46.084Z"
   },
   "rlgym/rlgym": {
     "fullName": "RLGym/rlgym",
@@ -1272,7 +1272,7 @@
     ],
     "homepage": "http://rlgym.org/rlgym/",
     "description": "A Gym-like environment for Reinforcement Learning in Rocket League",
-    "fetchedAt": "2026-12-05T13:26:36.456Z"
+    "fetchedAt": "2026-12-06T13:36:46.202Z"
   },
   "rolv-arild/necto": {
     "fullName": "Rolv-Arild/Necto",
@@ -1289,7 +1289,7 @@
     "topics": [],
     "homepage": null,
     "description": null,
-    "fetchedAt": "2026-12-05T13:26:36.554Z"
+    "fetchedAt": "2026-12-06T13:36:46.300Z"
   },
   "ryancampbell/kart-royale": {
     "fullName": "ryancampbell/kart-royale",
@@ -1315,7 +1315,7 @@
     ],
     "homepage": "https://racing.ryancampbell.com",
     "description": "A kart racing game in the browser with zero art assets — every texture, mesh, material and sound is generated in code. Built by a fleet of Claude agents in four days.",
-    "fetchedAt": "2026-12-05T13:26:36.539Z"
+    "fetchedAt": "2026-12-06T13:36:46.369Z"
   },
   "sirmammingtonham/alphastone": {
     "fullName": "sirmammingtonham/alphastone",
@@ -1342,7 +1342,7 @@
     ],
     "homepage": "",
     "description": "Using self-play, MCTS, and a deep neural network to create a hearthstone ai player",
-    "fetchedAt": "2026-12-05T13:26:36.608Z"
+    "fetchedAt": "2026-12-06T13:36:46.492Z"
   },
   "suragnair/alpha-zero-general": {
     "fullName": "suragnair/alpha-zero-general",
@@ -1377,7 +1377,7 @@
     ],
     "homepage": "",
     "description": "A clean implementation based on AlphaZero for any game in any framework + tutorial + Othello/Gobang/TicTacToe/Connect4 and more",
-    "fetchedAt": "2026-12-05T13:26:36.658Z"
+    "fetchedAt": "2026-12-06T13:36:46.493Z"
   },
   "tensorflow/minigo": {
     "fullName": "tensorflow/minigo",
@@ -1394,7 +1394,7 @@
     "topics": [],
     "homepage": "",
     "description": "An open-source implementation of the AlphaGoZero algorithm",
-    "fetchedAt": "2026-12-05T13:26:36.870Z"
+    "fetchedAt": "2026-12-06T13:36:46.640Z"
   },
   "torchcraft/torchcraft": {
     "fullName": "TorchCraft/TorchCraft",
@@ -1419,7 +1419,7 @@
     ],
     "homepage": "",
     "description": "Connecting Torch to StarCraft",
-    "fetchedAt": "2026-12-05T13:26:36.942Z"
+    "fetchedAt": "2026-12-06T13:36:46.755Z"
   },
   "trackmania-rl/tmrl": {
     "fullName": "trackmania-rl/tmrl",
@@ -1442,7 +1442,7 @@
     ],
     "homepage": "https://pypi.org/project/tmrl",
     "description": "Reinforcement Learning for real-time applications",
-    "fetchedAt": "2026-12-05T13:26:36.993Z"
+    "fetchedAt": "2026-12-06T13:36:46.861Z"
   },
   "tyagidevansh/donkey-kong-ai": {
     "fullName": "tyagidevansh/donkey-kong-ai",
@@ -1459,7 +1459,7 @@
     "topics": [],
     "homepage": "",
     "description": "Implementing the classic in pygame and training a NEAT AI to play it!",
-    "fetchedAt": "2026-12-05T13:26:37.139Z"
+    "fetchedAt": "2026-12-06T13:36:46.970Z"
   },
   "ugo-nama-kun/gym_torcs": {
     "fullName": "ugo-nama-kun/gym_torcs",
@@ -1476,11 +1476,11 @@
     "topics": [],
     "homepage": null,
     "description": null,
-    "fetchedAt": "2026-12-05T13:26:37.113Z"
+    "fetchedAt": "2026-12-06T13:36:46.946Z"
   },
   "unity-technologies/ml-agents": {
     "fullName": "Unity-Technologies/ml-agents",
-    "stars": 19933,
+    "stars": 19937,
     "forks": 4522,
     "openIssues": 26,
     "archived": false,
@@ -1501,7 +1501,7 @@
     ],
     "homepage": "https://unity.com/products/machine-learning-agents",
     "description": "The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning.",
-    "fetchedAt": "2026-12-05T13:26:37.361Z"
+    "fetchedAt": "2026-12-06T13:36:47.073Z"
   },
   "wimacs/diffusion_tetris": {
     "fullName": "Wimacs/diffusion_tetris",
@@ -1518,7 +1518,7 @@
     "topics": [],
     "homepage": null,
     "description": "GameNGen style diffusion model tetris game",
-    "fetchedAt": "2026-12-05T13:26:37.399Z"
+    "fetchedAt": "2026-12-06T13:36:47.265Z"
   },
   "yenchenlin/deeplearningflappybird": {
     "fullName": "yenchenlin/DeepLearningFlappyBird",
@@ -1539,6 +1539,6 @@
     ],
     "homepage": "",
     "description": "Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning).",
-    "fetchedAt": "2026-12-05T13:26:37.406Z"
+    "fetchedAt": "2026-12-06T13:36:47.257Z"
   }
 }
